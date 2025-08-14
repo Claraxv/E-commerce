@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  
+  body {
+    background-color: #f5f5f5;
+    height: 100vh;
+  }
+
+  .oferta{
+    width: 100%;
+    height: 3%;
+    background-color: #F69C8F;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .oferta a{
+    color: white;
+    font-family: "Karla", sans-serif;;
+  }
+
+  #img{
+    width: 200px;
+    height: 200px;
+  }
+
+  .div-busca{
+    background-color: #FFEDED;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+
+  }
+
+  .search-container {
+    display: flex;
+    align-items: center;
+    background-color: #FFC6C6;
+    padding: 8px 16px;
+    border-radius: 50px;
+    width: 700px;
+
+  }
+  
+  .search-container input {
+    border: none;
+    outline: none;
+    background: transparent;
+    flex: 1;
+    font-size: 14px;
+    color: #000;
+  }
+  
+  .search-container button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+  
+  .div-contato{
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    font-family: sans-serif; 
+  }
+
+  .div-contato img{
+    width: 60px;
+    height: 60px;
+  }
+
+  .div-contato a{
+    text-decoration: none;
+    color: #000;
+    font-family: "Karla", sans-serif;
+  }
+
+  .div-carrinho a{
+    text-decoration: none;
+    color: #000;
+    font-family: "Karla", sans-serif;
+  }
+
+  .div-carrinho img{
+    width: 60px;
+    height: 60px;
+  }
+
+  .div-carrinho{
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    font-family: sans-serif; 
+  }
+
+  .div-paginas{
+    background-color: #F69C8F;
+    height: 3%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .div-paginas a{
+    text-decoration: none;
+    color: #594100;
+    font-family: "Karla", sans-serif;
+  }
+  .carousel {
+    margin-top: 30px;
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    overflow: hidden;
+    background-color: #FFC6C6;
+    border-radius: 10px;
+  }
+
+  #test{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  
+  }
+
+
+  
+  .slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  .slide {
+    min-width: 100%;
+    display: none;
+  }
+  
+  .slide.active {
+    display: block;
+  }
+  
+  .prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 24px;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: black;
+  }
+  
+  .prev {
+    left: 10px;
+  }
+  
+  .next {
+    right: 10px;
+  }
+
+  .lançamento{
+  display: flex;
+  justify-content: center;
+  margin: 3%;
+  }
+
+  .div-imgs{
+    display: flex;
+    justify-content: space-around;
+  }
+
+  .div-imgs div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    background-color: white;
+  }
+
+  .div-info{
+    display: flex;
+    justify-content: space-around;
+    margin: 1%;
+  }
+
+  .div-info p{
+    font-family: "Karla", sans-serif;
+  }
+  
+  .rodape {
+    background-color: #FFC6C6;
+    padding: 30px 0 10px;
+    font-family: Arial, sans-serif;
+    color: #644A07;
+  }
+  
+  .rodape-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .rodape-sobre {
+    max-width: 300px;
+  }
+  
+  .rodape-logo {
+    width: 100px;
+    margin-bottom: 10px;
+  }
+  
+  .rodape-links h3,
+  .rodape-contato h3 {
+    margin-bottom: 10px;
+    color: #594100;
+  }
+  
+  .rodape-links ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .rodape-links ul li {
+    margin-bottom: 5px;
+  }
+  
+  .rodape-links ul li a {
+    color: #644A07;
+    text-decoration: none;
+  }
+  
+  .rodape-links ul li a:hover {
+    text-decoration: underline;
+  }
+  
+  .rodape-contato p {
+    margin: 5px 0;
+  }
+  
+  .rodape-direitos {
+    text-align: center;
+    border-top: 1px solid #FFDBDB;
+    margin-top: 20px;
+    padding-top: 10px;
+    font-size: 14px;
+  }
+  
+
+  

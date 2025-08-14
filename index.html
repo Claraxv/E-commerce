@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="oferta">
+        <a>FRETE GRATÍS EM COMPRAS ACIMA DE 400 + BRINDE</a>
+    </div>
+
+    <section class="div-busca">
+
+        <div id="logo">
+            <img id="img" src="logo.png" alt="">
+        </div>
+        
+        <div class="search-container">
+            <input type="text" placeholder="Busque aqui!" />
+            <button>
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" stroke="black"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-search"
+                    viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+            </button>
+        </div>
+
+      
+        <div class="div-contato">
+           <img src="perfil.png" alt="">
+           <a href="contato.html">Minha Conta</a>
+        </div>
+
+        <div class="div-carrinho">
+            <img src="carrinho-de-compras.png" alt="">
+            <a href="carrinho.html">Meu Carrinho</a>
+        </div>
+
+
+    </section>
+
+    <div class="div-paginas">
+        <a href="produto.html">NOVIDADES</a>
+        <a href="produto.html">PRODUTOS</a>
+        <a href="contato.html">CONTATOS</a>
+        <a href="">OFERTAS</a>
+        <a href="sobre.html">SOBRE NÓS</a>
+    </div>
+
+
+
+<div id="test">
+    <div class="carousel">
+        <button class="prev" onclick="prevSlide()">&#10094;</button>
+        
+        <div class="slides">
+          <img src="banner-desk-01.webp" class="slide active">
+          <img src="banner-desk-02.webp" class="slide">
+          <img src="banner_jogodelencol-alt_desk.webp" class="slide">
+        </div>
+      
+        <button class="next" onclick="nextSlide()">&#10095;</button>
+    </div>
+</div>
+
+<div class="lançamento">
+    <img src="lançamento.png" alt="">
+</div>
+
+<section class="div-imgs">
+    <div>
+        <img src="image-removebg-preview (1).png" alt="Jogo de Lençol">
+      </div>
+      
+      <div>
+        <img src="image-removebg-preview (2).png" alt="Jogo de Lençol">
+      </div>
+      
+      <div>
+        <img src="image-removebg-preview (3).png" alt="Jogo de Lençol">
+      </div>
+      
+      <div>
+        <img src="image-removebg-preview (4).png" alt="Jogo de Lençol">
+      </div>
+</section>
+
+<section class="div-info">
+    <div>
+        <p>Jogo de Lençol com Bainha <b>100%</b></p>
+        <p>Algodão Jorge</p>
+    </div>
+
+    <div>
+        <p>Jogo de Lençol com Bainha <b>100%</b></p>
+        <p>Algodão Jorge</p>
+    </div>
+
+    <div>
+        <p>Jogo de Lençol com Bainha <b>100%</b></p>
+        <p>Algodão Jorge</p>
+    </div>
+
+    <div>
+        <p>Jogo de Lençol com Bainha <b>100%</b></p>
+        <p>Algodão Jorge</p>
+    </div>
+</section>
+    
+<footer class="rodape">
+    <div class="rodape-container">
+     
+      <div class="rodape-sobre">
+        <img src="logo.png" alt="Kivra Logo" class="rodape-logo">
+        <p>Conforto e qualidade para sua casa. Roupas de cama, cobertores e muito mais com carinho especial para você.</p>
+      </div>
+  
+
+      <div class="rodape-links">
+        <h3>Links rápidos</h3>
+        <ul>
+          <li><a href="produto.html">Novidades</a></li>
+          <li><a href="produto.html">Produtos</a></li>
+          <li><a href="">Ofertas</a></li>
+          <li><a href="sobre.html">Sobre nós</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+  
+      <div class="rodape-contato">
+        <h3>Contato</h3>
+        <p>📍 Rua Exemplo, 123 - São Paulo</p>
+        <p>📞 (11) 99999-9999</p>
+        <p>✉️ contato@kivra.com</p>
+      </div>
+    </div>
+  
+    <div class="rodape-direitos">
+      <p>&copy; 2025 Kivra - Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+
+</body>
+
+<script>
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+  
+    function showSlide(index) {
+      slides.forEach(slide => slide.classList.remove('active'));
+      slides[index].classList.add('active');
+    }
+  
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+  
+    function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+    }
+  
+    // Auto slide
+    setInterval(nextSlide, 5000); // muda a cada 5 segundos
+</script>
+</html>
